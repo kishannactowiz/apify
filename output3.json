@@ -1,0 +1,139 @@
+{
+    "url": "https://apify.com/clockworks/tiktok-scraper",
+    "title_des": "Extract data from TikTok videos, hashtags, and users. Use URLs or search queries to scrape TikTok profiles, hashtags, posts, URLs, shares, followers, hearts, names, video, and music-related data. Export scraped data, run the scraper via API, schedule and monitor runs or integrate with other tools.",
+    "pricing": "from $1.70 / 1,000 results",
+    "rating": "4.8",
+    "review_count": "320",
+    "actor_state": {
+        "Bookmarked": "2.1K",
+        "Total users": "204K",
+        "Monthly active users": "15K",
+        "Issues response": "5.4"
+    },
+    "categories": [
+        {
+            "category_name": "Social media",
+            "category_link": "https://apify.com/store/categories/social-media"
+        },
+        {
+            "category_name": "Videos",
+            "category_link": "https://apify.com/store/categories/videos"
+        }
+    ],
+    "compass": "https://apify.com/clockworks",
+    "developer": "Maintained by Apify",
+    "table_data": [
+        {
+            "key": "Profile name",
+            "value": "Likes"
+        },
+        {
+            "key": "Plays",
+            "value": "Video URL"
+        },
+        {
+            "key": "Video description",
+            "value": "Video subtitles"
+        },
+        {
+            "key": "Bio",
+            "value": "Followers / Following count"
+        },
+        {
+            "key": "Hashtags used",
+            "value": "Ad post?"
+        },
+        {
+            "key": "Sponsored?",
+            "value": "Location of creation"
+        },
+        {
+            "key": "Whole TT videos",
+            "value": "Thumbnails"
+        },
+        {
+            "key": "Slideshow images",
+            "value": "Profile avatars"
+        },
+        {
+            "key": "Tiktok Data Extractor",
+            "value": "Tiktok Video Scraper"
+        },
+        {
+            "key": "TikTok Comments Scraper",
+            "value": "Tiktok Hashtag Analytics Scraper"
+        },
+        {
+            "key": "Tiktok Sound Scraper",
+            "value": "TikTok Discover Scraper"
+        },
+        {
+            "key": "NOT_FOUND",
+            "value": "Profile or hashtag does not exist"
+        },
+        {
+            "key": "POST_NOT_FOUND_OR_PRIVATE",
+            "value": "Post URL is gone or private"
+        },
+        {
+            "key": "POST_SENSITIVE",
+            "value": "Post is flagged as sensitive content"
+        },
+        {
+            "key": "NO_TRENDING_FOR_HASHTAG",
+            "value": "No ads found for this hashtag"
+        },
+        {
+            "key": "MUSIC_NOT_FOUND",
+            "value": "No videos found for the music tag"
+        },
+        {
+            "key": "SEARCH_QUERY_NOT_FOUND",
+            "value": "No videos found for the search query"
+        },
+        {
+            "key": "SEARCH_QUERY_PROFILE_NOT_FOUND",
+            "value": "No profiles found for the search query"
+        },
+        {
+            "key": "FILTER_NO_PASS",
+            "value": "Videos exist but none match the active date/popularity filters"
+        },
+        {
+            "key": "PROFILE_EMPTY",
+            "value": "Profile has no videos (or is behind a login wall)"
+        },
+        {
+            "key": "PROFILE_REPOSTS_EMPTY",
+            "value": "Profile has no reposts (or is behind a login wall)"
+        },
+        {
+            "key": "PROFILE_FOLLOWING_EMPTY",
+            "value": "Profile is not following anyone"
+        },
+        {
+            "key": "PROFILE_FOLLOWERS_EMPTY",
+            "value": "Profile has no followers"
+        },
+        {
+            "key": "PROFILE_PRIVATE",
+            "value": "Profile is private"
+        },
+        {
+            "key": "GOOGLE_RUN_NO_RESULTS",
+            "value": "Google-assisted run returned no results"
+        },
+        {
+            "key": "TRENDING_EMPTY",
+            "value": "Trending page returned no results"
+        },
+        {
+            "key": "INVALID_INPUT",
+            "value": "Actor failed due to bad configuration (run is also terminated)"
+        },
+        {
+            "key": "INVALID_URLS",
+            "value": "One or more start URLs were malformed"
+        }
+    ]
+}

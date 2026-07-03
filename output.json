@@ -1,0 +1,29 @@
+{
+    "url": "https://apify.com/0meetsares/dep-auditor",
+    "title_des": "Package Security & License Auditor MCP Server. Check package licenses, known vulnerabilities, and metadata across npm, PyPI, and Cargo ecosystems - all from your AI agent. Tools check_package - License, version, description, maintainers audit_vulns - Known CVEs via OSV.dev database",
+    "pricing": "Pay per usage",
+    "rating": "0.0",
+    "review_count": null,
+    "actor_state": {
+        "Bookmarked": "0",
+        "Total users": "1",
+        "Monthly active users": "0"
+    },
+    "categories": [
+        {
+            "category_name": "MCP servers",
+            "category_link": "https://apify.com/store/categories/mcp-servers"
+        },
+        {
+            "category_name": "AI",
+            "category_link": "https://apify.com/store/categories/ai"
+        },
+        {
+            "category_name": "Developer tools",
+            "category_link": "https://apify.com/store/categories/developer-tools"
+        }
+    ],
+    "compass": "https://apify.com/0meetsares",
+    "developer": "Maintained by Community",
+    "table_data": null
+}

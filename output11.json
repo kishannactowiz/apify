@@ -1,0 +1,33 @@
+[
+    {
+        "url": "https://apify.com/agenscrape/whois-domain-lookup/api/cli",
+        "page_hash": "dcda6da7ba94d8784ee5c8249e721453",
+        "title_des": "Fast WHOIS domain lookup. Get domain registration data including status, nameservers, registrar info, expiration dates, DNSSEC, and contacts. Supports all major TLDs (.com, .org, .io, .uk, etc). $0.001 per result.",
+        "pricing": "$1.00 / 1,000 results",
+        "rating": "0.0",
+        "review_count": null,
+        "actor_state": {
+            "Bookmarked": "1",
+            "Total users": "114",
+            "Monthly active users": "25"
+        },
+        "categories": [
+            {
+                "category_name": "AI",
+                "category_link": "https://apify.com/store/categories/ai"
+            },
+            {
+                "category_name": "Developer tools",
+                "category_link": "https://apify.com/store/categories/developer-tools"
+            },
+            {
+                "category_name": "Automation",
+                "category_link": "https://apify.com/store/categories/automation"
+            }
+        ],
+        "compass": "https://apify.com/agenscrape",
+        "developer": "Maintained by Community",
+        "table_data": null,
+        "status": "done"
+    }
+]
